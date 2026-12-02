@@ -74,9 +74,6 @@ CPU-Scheduling-Simulator-Visualizer/
 - SJF (Shortest Job First)
 - SRTF (Shotest Remaining Time First)
 - Round Robin
-- Priority Scheduling [Preemptive] 
-- Non Priority Scheduling [Non-Preemptive]
-
  
 ---
 
